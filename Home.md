@@ -1,1 +1,1 @@
-Welcome to the semesterprojektFX wiki!
+Welcome to the semesterprojektFX!
